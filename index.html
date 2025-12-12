@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Canaan Preschool — Book a Free Tour</title>
+  <meta name="description" content="Canaan Preschool: nurturing curious minds. Book a free tour, download our Preschool Readiness Checklist, and join our community." />
+
+  <!-- Google Fonts (replace or self-host if needed) -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Quicksand:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root{ --brand-blue:#0277BD; --brand-aqua:#00A9A5; --accent:#29B6F6; --muted:#6b7280; --bg:#f7fbff; }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family: 'Quicksand', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#073042}
+    .container{max-width:980px;margin:36px auto;padding:28px;background:white;border-radius:12px;box-shadow:0 8px 30px rgba(2,39,61,0.08)}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:84px;height:84px;border-radius:12px;overflow:hidden;background:white;display:flex;align-items:center;justify-content:center}
+    .logo img{max-width:100%;height:auto}
+    h1{font-family:'Baloo 2',cursive;font-size:28px;margin:0;color:var(--brand-blue)}
+    p.lead{margin:6px 0 18px;color:var(--muted)}
+
+    .grid{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
+
+    .card{padding:20px;border-radius:10px}
+    .hero{background:linear-gradient(180deg, rgba(41,182,246,0.08), rgba(2,39,61,0.02));border:1px solid rgba(2,39,61,0.04)}
+
+    .features{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+    .feat{background:rgba(2,39,61,0.03);padding:8px 12px;border-radius:10px;font-size:14px}
+
+    form{background:white;border-radius:10px;padding:18px;border:1px solid rgba(2,39,61,0.04)}
+    label{display:block;font-size:13px;margin-bottom:6px;color:#08323b}
+    input[type=text],input[type=email],select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef6;font-size:14px}
+    .small{font-size:13px;color:var(--muted);margin-top:6px}
+
+    .row{display:flex;gap:10px}
+    .row .col{flex:1}
+    .btn{display:inline-block;padding:12px 16px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--brand-blue),var(--brand-aqua));color:white;font-weight:600;cursor:pointer}
+    .muted{color:var(--muted);font-size:13px}
+
+    .download-badge{display:inline-flex;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;background:linear-gradient(90deg, rgba(0,169,165,0.08), rgba(2,39,61,0.02));border:1px solid rgba(2,39,61,0.03)}
+
+    .success{padding:18px;border-radius:10px;background:#e6f7f4;border:1px solid #bfeee5;color:#0b5a51}
+
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px}
+
+    @media(max-width:880px){
+      .grid{grid-template-columns:1fr;}
+      .logo{width:64px;height:64px}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <div class="logo" aria-hidden="true">
+        <!-- Replace src with your logo file or full URL -->
+        <img src="data:image/jpeg;base64,/9j/4QFYRXhpZgAATU0AKgAAAAgABgEAAAMAAAABBDAAAAEBAAMAAAABApQAAAExAAIAAAAQAAAAVodpAAQAAAABAAAAegESAAMA..." alt="Canaan Preschool logo"/>
+      </div>
+      <div>
+        <h1>Canaan Preschool</h1>
+        <p class="lead">Nurturing curious minds. Book a free tour and get our Preschool Readiness Checklist eBook.</p>
+        <div class="features" aria-hidden="true">
+          <div class="feat">Play-based learning</div>
+          <div class="feat">Safe, caring environment</div>
+          <div class="feat">Qualified teachers</div>
+        </div>
+      </div>
+    </header>
+
+    <section style="margin-top:22px" class="grid">
+      <div>
+        <div class="card hero">
+          <h2 style="margin-top:0;color:var(--brand-blue)">Help your child start school with confidence</h2>
+          <p class="muted">Download our free Preschool Readiness Checklist eBook and book a no-pressure, in-person tour of Canaan Preschool. Find out program options, see our classrooms, and meet our teachers.</p>
+
+          <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+            <div class="download-badge">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v12" stroke="#0277BD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 11l4 4 4-4" stroke="#0277BD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="3" y="17" width="18" height="4" rx="1" stroke="#0277BD" stroke-width="1.2"/></svg>
+              <div>
+                <div style="font-weight:600">Free eBook</div>
+                <div class="small">Preschool Readiness Checklist</div>
+              </div>
+            </div>
+
+            <div style="margin-left:auto">
+              <a class="btn" href="#lead-form">Get the Checklist</a>
+            </div>
+          </div>
+
+          <hr style="margin:18px 0;border:none;border-top:1px solid rgba(2,39,61,0.06)"/>
+
+          <h3 style="margin-bottom:6px;color:#073042">Why families choose Canaan</h3>
+          <ul style="margin-top:6px;color:var(--muted)">
+            <li>Small class sizes for individual attention</li>
+            <li>Structured play & early literacy activities</li>
+            <li>Safe pick-up & drop-off routines</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <a class="btn" href="https://calendly.com/your-school/book-tour" target="_blank" rel="noopener">Book a Free Tour</a>
+          <a style="display:inline-block;padding:12px 16px;border-radius:10px;border:1px solid rgba(2,39,61,0.06);background:white;color:var(--brand-blue);text-decoration:none;font-weight:600" href="tel:+918072379806">Call: +91 80723 79806</a>
+          <a style="display:inline-block;padding:12px 16px;border-radius:10px;border:1px solid rgba(2,39,61,0.06);background:white;color:var(--brand-blue);text-decoration:none;font-weight:600" href="https://wa.me/918072379806">WhatsApp</a>
+        </div>
+
+      </div>
+
+      <aside>
+        <form id="lead-form" aria-label="Lead capture form" class="card" onsubmit="return handleSubmit(event)">
+          <h3 style="margin-top:0;color:var(--brand-blue)">Get the Free Checklist + Book a Tour</h3>
+
+          <label for="parentName">Parent / Guardian Name</label>
+          <input id="parentName" name="parentName" type="text" required />
+
+          <label for="childName">Child's Name</label>
+          <input id="childName" name="childName" type="text" />
+
+          <div class="row" style="margin-top:10px">
+            <div class="col">
+              <label for="childAge">Child's Age</label>
+              <input id="childAge" name="childAge" type="text" placeholder="e.g. 3 years" />
+            </div>
+            <div class="col">
+              <label for="startDate">Preferred Start Date</label>
+              <input id="startDate" name="startDate" type="text" placeholder="e.g. Sept 2026" />
+            </div>
+          </div>
+
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" type="text" required />
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+
+          <label for="message">Message (optional)</label>
+          <textarea id="message" name="message" rows="3"></textarea>
+
+          <div style="margin-top:10px;display:flex;align-items:center;gap:10px">
+            <input id="consent" name="consent" type="checkbox" required />
+            <label for="consent" class="small">I agree to be contacted by Canaan Preschool about enrollment and events. Privacy policy applies.</label>
+          </div>
+
+          <div style="margin-top:14px;display:flex;gap:10px">
+            <button class="btn" type="submit">Send & Get Checklist</button>
+            <a class="btn" href="https://calendly.com/your-school/book-tour" style="background:white;color:var(--brand-blue);border:1px solid rgba(2,39,61,0.06);text-decoration:none;display:inline-flex;align-items:center;justify-content:center" target="_blank" rel="noopener">Or schedule a tour</a>
+          </div>
+
+          <div id="form-result" style="margin-top:12px;display:none"></div>
+
+          <p class="small" style="margin-top:12px">You will receive a link to download the checklist after submitting the form. We respect your privacy and will never share your information.</p>
+        </form>
+      </aside>
+    </section>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Canaan Preschool — Make a smart choice.</p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Basic form handler: replace with your server endpoint, Mailchimp/Formspree, or Zapier webhook
+    function handleSubmit(e){
+      e.preventDefault();
+      const form = e.target;
+      const resultBox = document.getElementById('form-result');
+
+      const data = {
+        parentName: form.parentName.value,
+        childName: form.childName.value,
+        childAge: form.childAge.value,
+        startDate: form.startDate.value,
+        phone: form.phone.value,
+        email: form.email.value,
+        message: form.message.value
+      };
+
+      // For demo: show success message and provide a download link
+      resultBox.style.display = 'block';
+      resultBox.className = 'success';
+      resultBox.innerHTML = '<strong>Thanks!</strong> We received your request. <a href="/assets/Canaan_Preschool_Readiness_Illustrated.pdf" target="_blank">Download the Checklist (PDF)<\/a> — we will contact you shortly to book a tour.';
+
+      // TODO: send `data` to your CRM or email service
+      // Example options: Formspree, Netlify Forms, Zapier Webhook, or your own server endpoint.
+      // fetch('https://your-server.example/lead', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      //   .then(r => r.json()).then(()=>{/*handle*/}).catch(()=>{/*handle*/});
+
+      form.reset();
+      return false;
+    }
+  </script>
+
+  <!-- Schema.org markup for lead generation -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Canaan Preschool",
+    "url": "https://your-school-website.example",
+    "logo": "https://your-website.example/assets/logo.png",
+    "sameAs": ["https://facebook.com/yourpage","https://instagram.com/yourpage"]
+  }
+  </script>
+
+</body>
+</html>
